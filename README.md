@@ -194,12 +194,35 @@ npm test
 
 ## Screenshots
 
-Add images to `docs/screenshots` and link them here:
+### Sign-in
 
-- Overview with the build matrix
-- Pipeline page with the duration chart
-- Webhook setup panel
-- Builds table with filters
+![PipelineWatch account registration screen](docs/login.png)
+
+### Dashboard
+
+![Pipeline overview and build matrix](docs/overview-1.png)
+
+![Dashboard showing recent pipeline builds](docs/overview-2.png)
+
+### Pipeline builds
+
+![Pipeline metrics and build duration chart](docs/simulate-build-1.png)
+
+![Build duration chart and build filters](docs/simulate-build-2.png)
+
+![Pipeline build history and filters](docs/simulate-build-3.png)
+
+![Pipeline build table](docs/simulate-build-4.png)
+
+### Webhook setup
+
+![Webhook setup and signing instructions](docs/webhook-1.png)
+
+![Webhook setup with pipeline statistics](docs/webhook-2.png)
+
+### Test suite
+
+![Server test suite passing](docs/test.png)
 
 ## Known limitations
 
