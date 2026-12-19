@@ -1,0 +1,26 @@
+services:
+  mongo:
+    image: mongo:7
+    volumes:
+      - mongo-data:/data/db
+
+  server:
+    build: ./server
+    environment:
+      NODE_ENV: production
+      SESSION_SECRET: "${SESSION_SECRET:?Set a 32+ character SESSION_SECRET}"
+      MONGODB_URI: mongodb://mongo:27017/pipelinewatch
+      CLIENT_ORIGIN: http://localhost:8080
+      PUBLIC_URL: http://localhost:8080
+    depends_on:
+      - mongo
+
+  client:
+    build: ./client
+    ports:
+      - "8080:80"
+    depends_on:
+      - server
+
+volumes:
+  mongo-data:
