@@ -4,6 +4,10 @@ PipelineWatch keeps the build history of your CI pipelines in one place. Each pi
 
 Built with MongoDB, Express, React and Node for the Frigga Cloud Labs software developer intern assessment.
 
+## Live demo
+
+Visit [PipelineWatch](https://pipelinewatchproject.vercel.app/) and create an account to try the app.
+
 ## The problem
 
 Teams run builds across many repositories. Build results live inside each CI tool, which makes it hard to answer simple questions: which pipeline fails most, is a build getting slower, what failed on the last run. PipelineWatch collects results from any CI system that can send an HTTP request.
